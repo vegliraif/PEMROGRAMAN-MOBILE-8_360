@@ -32,7 +32,6 @@ class MainActivity : AppCompatActivity(), TaskAdapter.Listener {
 
         FirebaseApp.initializeApp(this)
 
-        // PERBAIKAN DI SINI
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.rootView)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
