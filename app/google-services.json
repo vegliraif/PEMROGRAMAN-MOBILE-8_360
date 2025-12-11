@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "687167824236",
+    "project_id": "veglipost8360-ad4f7",
+    "storage_bucket": "veglipost8360-ad4f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687167824236:android:71b98341befc9dcf249349",
+        "android_client_info": {
+          "package_name": "com.vegli.post_8_360"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeTZDLuSh01ph0HCBmNTY1qqLd5Ny3F0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
